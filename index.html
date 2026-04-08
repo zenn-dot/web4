@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-zinc-800 text-white ">
+
+  <div class="flex justify-between items-center pr-5 pl-5  bg-black w-full h-[80px]">
+    <h1 class="text-xl"><span class="font-bold text-2xl">Cogni</span> Track</h1>
+    <button class="bg-red-600 rounded-xl w-[100px] h-[37px] ">+Add Item</button>
+  </div>
+
+<div class="  mt-10 px-5 space-y-5 ">
+
+
+   <div class="col-span-2 bg-black mt-5 w-[600px] h-[300px] rounded-xl ml-2 p-5 ">
+    <div class="flex justify-between items-center">
+      <h1 class="font-bold text-2xl">Hours Studied</h1>
+     <button class="bg-zinc-500 rounded-xl w-[110px] h-[37px] ">Last 15 Days</button></div>
+     <img src="red-chart.png" class="w-full h-auto mt-5">
+   </div>
+   
+<div class="grid grid-cols-2 grid-rows-2 gap-3 ml-150 -mt-80 mr-3">
+
+<div class="bg-black rounded-xl w-[400px] h-[150px] p-5 ml-5 border-l-4 border-red-600">
+  <div class="flex justify-between items-center">
+    <p>Total Hours Studied</p>
+    <img src="circle.png" class="w-[25px] h-[25px]">
+  </div>
+    
+    <h1 class="font-bold text-2xl mt-10">57.4h</h1>
+   </div>
+
+  <div class="bg-black rounded-xl w-[400px] h-[150px] p-5 ml-5 border-l-4 border-red-600">
+    <div class="flex justify-between items-center">
+       <p>Total Studied</p>
+       <img src="circle.png" class="w-[25px] h-[25px]" >
+    </div>
+   
+    <h1 class="font-bold text-2xl mt-10">13</h1>
+   </div>
+
+   <div class="bg-black rounded-xl w-[400px] h-[150px] p-5 ml-5 border-l-4 border-red-600">
+    <div class="flex justify-between items-center">
+      <p>Completion Rate</p>
+    <img src="circle.png" class="w-[25px] h-[25px]">
+    </div>
+    <h1 class="font-bold text-2xl mt-10">54%</h1>
+   </div>
+
+   <div class="bg-black rounded-xl w-[400px] h-[150px] p-5 ml-5 border-l-4 border-red-600">
+    <div class="flex justify-between items-center ">
+      <p>Most Studied Category</p>
+    <img src="circle.png" class="w-[25px] h-[25px]">
+       </div>
+       <h1 class="font-bold text-2xl mt-10">Programming</h1>
+     
+   </div>
+</div>
+   
+</div>
+
+<div class="bg-black rounded-xl w-full mt-5 ml-5  p-5 h-[400px] ">
+ <h1 class="font-bold text-2xl ">Study Session</h1>
+ <p>5 Last Session</p>
+   <table class="min-w-full bg-black text-white rounded-xl overflow-hidden mt-5">
+    <thead class="bg-zinc-800">
+      <tr>
+        <th class="py-3 px-5 text-left">ITEM</th>
+        <th class="py-3 px-5 text-left">CATEGORY</th>
+        <th class="py-3 px-5 text-left">TIME STUDIED</th>
+        <th class="py-3 px-5 text-left">COMPLETED</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="border-b border-zinc-700">
+        <td class="py-3 px-5">React Fundamentals</td>
+        <td class="py-3 px-5">Programming</td>
+        <td class="py-3 px-5">134 Min</td>
+        <td class="py-3 px-5">In Progress</td>
+      </tr>
+      <tr class="border-b border-zinc-700">
+        <td class="py-3 px-5">Quantum Mechanics</td>
+        <td class="py-3 px-5">Mathematics</td>
+        <td class="py-3 px-5">225 Min</td>
+        <td class="py-3 px-5">In Progress</td>
+      </tr>
+      <tr class="border-b border-zinc-700">
+        <td class="py-3 px-5">Quantum Mechanics</td>
+        <td class="py-3 px-5">Mathematics</td>
+        <td class="py-3 px-5">25 Min</td>
+        <td class="py-3 px-5">Not Completed</td>
+      </tr>
+      <tr class="border-b border-zinc-700">
+        <td class="py-3 px-5">Linear Algebra</td>
+        <td class="py-3 px-5">Language</td>
+        <td class="py-3 px-5">145 Min</td>
+        <td class="py-3 px-5">Completed</td>
+      </tr>
+      <tr>
+        <td class="py-3 px-5">French Verbs</td>
+        <td class="py-3 px-5">Programming</td>
+        <td class="py-3 px-5">452 Min</td>
+        <td class="py-3 px-5">Completed</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+
+
+</body>
+</html>
